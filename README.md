@@ -4,11 +4,21 @@
 
 The pattern behind every monitoring/alerting bot is the same: scrape a source → rank or summarize with AI → alert you → run on a schedule. I run this stack across crypto signals, on-chain cluster detection, and OSS bounty hunting — and I'm turning it into tools you can pick up.
 
+## ⛓️ Building on-chain
+
+I'm expanding from Solana data tooling into writing on-chain code.
+
+- **[nervos-ckb-playground](https://github.com/baronguyen001/nervos-ckb-playground)** — learning Nervos CKB in public: notes on the cell model, a hello-world Script in TypeScript (ckb-js-vm) tested on a local devnet, and a read-only Python RPC tool. Updated weekly.
+- **Solana data tooling** — [wallet-cluster-detector](https://github.com/baronguyen001/wallet-cluster-detector), [dex-chart-dashboard](https://github.com/baronguyen001/dex-chart-dashboard), [helius-rate-limiter](https://github.com/baronguyen001/helius-rate-limiter) (details below).
+- Next up: open-source contributions in the Stellar and Solana ecosystems.
+
+Open to builder programs, grants and OSS bounties. Find me on X [@baronguyen001](https://x.com/baronguyen001) or Telegram [@baronguyen001](https://t.me/baronguyen001).
+
 ## 🚀 Build automation bots with Claude
 
 - **[ai-automation-skills](https://github.com/baronguyen001/ai-automation-skills)** *(v0.6.0 — live)* — 35 production-tested Claude Code skills for the scrape → AI → alert stack: Gemini cost control + prompt caching + structured output, Telegram + Slack alerts, cron scheduling, resumable pipelines, IMAP email digests, walk-forward validation + backtest comparison, OSS bounty + GitHub-label scouting, webhook intake, SQLite state, proxy rotation, vision extraction, hardened HTTP-retry sessions, CSV/Markdown reporting, `.env` config loading, rate-limit budgeting. One command:
   `/plugin install ai-automation-skills@baronguyen001`
-- **Trawlkit** *(shipping soon)* — a paid starter kit that wires these skills into runnable Python bots: Playwright scraper + cost-controlled Gemini + Telegram/Discord alerts + scheduler + a `tk` CLI + 4 working bots. Follow [@barobaonguyen](https://x.com/barobaonguyen) for launch.
+- **Trawlkit** *(shipping soon)* — a paid starter kit that wires these skills into runnable Python bots: Playwright scraper + cost-controlled Gemini + Telegram/Discord alerts + scheduler + a `tk` CLI + 4 working bots. Follow [@baronguyen001](https://x.com/baronguyen001) for launch.
 
 ## 🔬 Built and battle-tested
 
@@ -40,6 +50,6 @@ The pattern behind every monitoring/alerting bot is the same: scrape a source �
 ## Working with me
 
 Available for AI-agent / LLM integration, data pipelines, and scraping/automation work.
-Reach me: [@barobaonguyen](https://x.com/barobaonguyen) on X
+Reach me: [@baronguyen001](https://x.com/baronguyen001) on X
 
 Build-in-public threads on cost optimization, walk-forward validation, and shipping small products. See pinned tweet 👇
