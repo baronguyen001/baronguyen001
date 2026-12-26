@@ -6,10 +6,13 @@ The pattern behind every monitoring/alerting bot is the same: scrape a source �
 
 ## ⛓️ Building on-chain
 
-I'm expanding from Solana data tooling into writing on-chain code.
+I'm expanding from Solana data tooling into other chains and on-chain code.
 
-- **[nervos-ckb-playground](https://github.com/baronguyen001/nervos-ckb-playground)** — learning Nervos CKB in public: notes on the cell model, a hello-world Script in TypeScript (ckb-js-vm) tested on a local devnet, and a read-only Python RPC tool. Updated weekly.
-- **Solana data tooling** — [wallet-cluster-detector](https://github.com/baronguyen001/wallet-cluster-detector), [dex-chart-dashboard](https://github.com/baronguyen001/dex-chart-dashboard), [helius-rate-limiter](https://github.com/baronguyen001/helius-rate-limiter) (details below).
+- **[nervos-ckb-playground](https://github.com/baronguyen001/nervos-ckb-playground)** — learning Nervos CKB in public: notes on the cell model, a hello-world Script in TypeScript (ckb-js-vm) tested on a local devnet, and a read-only Python RPC tool.
+- **[wallet-cluster-detector](https://github.com/baronguyen001/wallet-cluster-detector)** — a read-only auditor for Solana wallet signals: which wallets act together, and what followers earned after delay and costs. In the Superteam Vietnam Winter Challenge.
+- **[bsc-quiet-watch](https://github.com/baronguyen001/bsc-quiet-watch)** — a BNB Chain wallet watcher that sends every RPC call through the Nym mixnet, so the RPC provider does not see your IP.
+- **[ckb-rpc-radar](https://github.com/baronguyen001/ckb-rpc-radar)** — latency, error and tip-lag measurements for public CKB RPC endpoints.
+- **More Solana tooling** — [dex-chart-dashboard](https://github.com/baronguyen001/dex-chart-dashboard), [helius-rate-limiter](https://github.com/baronguyen001/helius-rate-limiter) (details below).
 - Next up: open-source contributions in the Stellar and Solana ecosystems.
 
 Open to builder programs, grants and OSS bounties. Find me on X [@baronguyen001](https://x.com/baronguyen001) or Telegram [@baronguyen001](https://t.me/baronguyen001).
@@ -41,7 +44,7 @@ Open to builder programs, grants and OSS bounties. Find me on X [@baronguyen001]
 ## 📊 Crypto / on-chain (proof it runs at scale)
 
 - **[confluence-scanner](https://github.com/baronguyen001/confluence-scanner)** *(v0.5.0 — live)* — Walk-forward-first confluence scorer: TA + on-chain + funding (Binance + Bybit + OKX), with bull/bear/chop regime-split backtests and a static dashboard. The framework that rejects my own bad strategies. Package `confscan`, CI on 3.11/3.12 × Ubuntu/Windows.
-- **[wallet-cluster-detector](https://github.com/baronguyen001/wallet-cluster-detector)** *(v0.4.0 — live)* — Detect wallet clusters buying the same token within minutes. Helius + DexScreener pipeline, score-weighted detector, paper-trade simulator, a Base/EVM read adapter, and a signature-verified webhook receiver. Package `clusterdetect`.
+- **[wallet-cluster-detector](https://github.com/baronguyen001/wallet-cluster-detector)** — Audit past wallet alerts: wallets that buy in step, wallets with the same first funder, and follower returns after delay and costs, as Markdown, HTML or JSON. Also a live cluster detector, paper trades, an MCP server and a signature-verified webhook receiver. Package `clusterdetect`.
 - **[dex-chart-dashboard](https://github.com/baronguyen001/dex-chart-dashboard)** *(v0.2.0 — live)* — Self-hosted DEX token chart dashboard: multi-timeframe candlesticks (1m–1d) from GeckoTerminal with **30m/2h resampled locally**, live price/liquidity from DexScreener, and a throttle + 429 backoff + 15-min cache to survive the free tier. v0.2 adds **read-only EMA/RSI overlays**, a **multi-token compare view**, and **PNG chart-snapshot** export. **No API keys.** Flask + Chart.js, import/CLI `dexscope`. CI on 3.11/3.12 × Ubuntu/Windows.
 - **[pump-research-framework](https://github.com/baronguyen001/pump-research-framework)** *(v0.3.0 — live)* — A 4-layer (narrative / social / on-chain / catalyst) confluence framework + an offline deterministic scorer, case studies, and a sizing playbook. Now with a keyless narrative finder, a per-strategy backtest, and an HTML scorecard. Package `pumpscore`, stdlib-only.
 - **[helius-rate-limiter](https://github.com/baronguyen001/helius-rate-limiter)** *(v0.6.0 — live)* — Survive the Helius free tier: RPS limiter + monthly-quota budget + circuit breaker + multi-key rotation + token-bucket + a Prometheus exporter, plus an adaptive AIMD limiter and a restart-surviving persistent monthly quota. Sync + async, stdlib-only.
